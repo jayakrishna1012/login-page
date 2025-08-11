@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* Left Image Section */
+.image-section {
+    flex: 1.3;
+    background: url(lake-blue-moonlight-moon-wallpaper-preview.jpg)
+        center/cover no-repeat;
+    position: relative;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right,);
+}
+
+/* Right Form Section */
+.form-section {
+    flex: 1;
+    background: rgb(170, 129, 129);
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-synthesis-style: inherit;
+    font-size: xx-large;
+    color: gold;
+    
+
+}
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    padding: 10px;
+    margin-top: 5px;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    outline: none;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-bottom: 1px solid #ff0096;
+}
+input:hover{
+    transform: translateY(-5px);
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.checkbox a {
+    color: #ff0096;
+    text-decoration: none;
+}
+}
+.btn {
+    background: linear-gradient(to right, #ff0096, #ff66cc);
+    border: none;
+    padding: 12px;
+    color: white;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.signin-link {
+    margin-top: 15px;
+    color: #666;
+    cursor: pointer;
+}
